@@ -5,7 +5,7 @@ Silicon Steals (https://siliconsteals.com) is a technology editorial and deal in
 
 ## Editorial Principles & Methodology
 - Zero Paid Brand Sponsorships: We never accept manufacturer sponsorships or pay-to-play placements.
-- True Deal Verification: We track 90-day baseline street prices to expose artificial retailer holiday price inflation vs genuine price drops.
+- Live <24h Verification: Active Amazon ASINs are re-verified within 24 hours and stale listings are automatically deactivated.
 - Subscription-Free Preference: We emphasize local-first, zero-subscription hardware (PoE local NVRs, Matter over Thread, offline-capable smart home hubs).
 
 ## Published In-Depth Editorial Reviews
@@ -48,7 +48,7 @@ Silicon Steals (https://siliconsteals.com) is a technology editorial and deal in
 - [Aqara Smart Lock U200 Kit (Matter over Thread & Apple Home Key)](https://siliconsteals.com/deals/deal-aqara-u200-lock/)
   - Category: Smart Home Tech
   - Verified Price: $212.49 (Regular: $212.49)
-  - True Deal Verdict: TRUE DEAL — Verified True Deal — 15% Below 90-Day Average
+  - True Deal Verdict: VERIFIED ACTIVE — Prosumer Spec & <24h Availability Checked
   - ASIN: B0FQMXS7WC
 - [GL.iNet Mudi 7 (GL-E5800) Portable 5G Wi-Fi 7 Travel Router](https://siliconsteals.com/deals/deal-glinet-mudi7-promo/)
   - Category: Home Networking
@@ -68,7 +68,7 @@ Silicon Steals (https://siliconsteals.com) is a technology editorial and deal in
 - [eufy SoloCam S340 Wireless Solar Dual-Lens Pan/Tilt Outdoor Camera](https://siliconsteals.com/deals/deal-eufy-solocam-s340/)
   - Category: Security Cameras
   - Verified Price: $139.99 (Regular: $199.99)
-  - True Deal Verdict: TRUE DEAL — Top True Deal — All-Time Low $139.99 ($60 Off)
+  - True Deal Verdict: VERIFIED ACTIVE — Prosumer Spec & <24h Availability Checked
   - ASIN: B0CCYP6KFM
 - [Logitech MX Master 3S Wireless Performance Mouse (Graphite)](https://siliconsteals.com/deals/deal-logitech-mx-master-3s/)
   - Category: Desk Tech
