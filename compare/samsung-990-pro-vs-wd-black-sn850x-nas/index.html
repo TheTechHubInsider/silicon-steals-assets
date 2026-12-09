@@ -11,7 +11,7 @@
   body { margin:0; font-family:Inter,system-ui,-apple-system,sans-serif; background:#090d16; color:#e2e8f0; line-height:1.65; }
   .wrap { max-width:980px; margin:0 auto; padding:1.5rem 1.25rem 3rem; }
   .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; padding-bottom:1rem; border-bottom:1px solid #1e293b; margin-bottom:1.5rem; font-size:0.9rem; }
-  .nav a { color:#38bdf8; text-decoration:none; font-weight:700; }
+  .nav a { color:#38bdf8; text-decoration:none; font-weight:700; min-height:48px; display:inline-flex; align-items:center; }
   .hero { background:#0f172a; border:1px solid #1e293b; border-radius:14px; padding:1.5rem; margin-bottom:1.5rem; }
   .pill { display:inline-block; background:rgba(16,185,129,0.14); color:#34d399; border:1px solid rgba(16,185,129,0.35); padding:0.2rem 0.65rem; border-radius:999px; font-size:0.75rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; }
   h1 { margin:0.65rem 0 0.5rem; font-size:1.75rem; line-height:1.25; color:#f8fafc; }
@@ -21,6 +21,7 @@
   .cta { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0.7rem 1.15rem; border-radius:9px; background:#f59e0b; color:#090d16; font-weight:800; text-decoration:none; margin-top:0.75rem; }
   .cta-alt { background:#38bdf8; color:#090d16; }
   table { width:100%; border-collapse:collapse; margin:1rem 0 1.5rem; background:#0f172a; border:1px solid #1e293b; border-radius:12px; overflow:hidden; font-size:0.92rem; }
+  .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
   th, td { padding:0.75rem 0.9rem; border-bottom:1px solid #1e293b; text-align:left; vertical-align:top; }
   th { background:#111c33; color:#f8fafc; font-weight:700; }
   .disclosure { margin-top:2rem; padding:1rem 1.15rem; background:#0b1220; border:1px solid #1e293b; border-radius:10px; font-size:0.84rem; color:#94a3b8; }
@@ -40,9 +41,10 @@
       </div>
     </nav>
     <header class="hero">
-      <span class="pill">Networking &amp; Storage • Verified 2026-12-09 02:15 UTC</span>
+      <span class="pill">Networking &amp; Storage • Verified 2026-12-09 06:12 UTC</span>
       <h1>Samsung 990 PRO 2TB vs WD_BLACK SN850X 2TB: Best Gen4 NVMe for NAS &amp; Lab</h1>
       <p style="color:#cbd5e1;margin:0.35rem 0 0">Sustained SLC cache behavior, thermal efficiency, Proxmox VM endurance, and PlayStation 5 / workstation speeds compared.</p>
+      
       <p style="font-size:0.82rem;color:#94a3b8;margin:0.75rem 0 0">As an Amazon Associate I earn from qualifying purchases.</p>
     </header>
 
@@ -64,10 +66,12 @@
     </div>
 
     <h2>Head-to-Head Technical Specification Matrix</h2>
-    <table>
-      <thead><tr><th>Dimension</th><th>Samsung 990 PRO 2TB (PCIe 4.0)</th><th>WD_BLACK SN850X 2TB (PCIe 4.0)</th></tr></thead>
-      <tbody><tr><td><strong>Interface &amp; Form Factor</strong></td><td>PCIe 4.0 x4 NVMe 2.0 (M.2 2280)</td><td>PCIe 4.0 x4 NVMe 1.4 (M.2 2280)</td></tr><tr><td><strong>Sequential Read / Write</strong></td><td>Up to 7,450 MB/s Read / 6,900 MB/s Write</td><td>Up to 7,300 MB/s Read / 6,600 MB/s Write</td></tr><tr><td><strong>Random 4K Performance</strong></td><td>Up to 1,400K / 1,550K IOPS</td><td>Up to 1,200K / 1,100K IOPS</td></tr><tr><td><strong>DRAM Cache &amp; Controller</strong></td><td>In-House Pascal Controller + 2GB LPDDR4</td><td>In-House WD Controller + 2GB DDR4</td></tr><tr><td><strong>Rated Endurance (2TB)</strong></td><td>1,200 TBW + 5-Year Limited Warranty</td><td>1,200 TBW + 5-Year Limited Warranty</td></tr><tr><td><strong>Thermal Profile</strong></td><td>High Power Efficiency per Watt</td><td>Slightly Warmer Under Full Write Bursts</td></tr></tbody>
-    </table>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Dimension</th><th>Samsung 990 PRO 2TB (PCIe 4.0)</th><th>WD_BLACK SN850X 2TB (PCIe 4.0)</th></tr></thead>
+        <tbody><tr><td><strong>Interface &amp; Form Factor</strong></td><td>PCIe 4.0 x4 NVMe 2.0 (M.2 2280)</td><td>PCIe 4.0 x4 NVMe 1.4 (M.2 2280)</td></tr><tr><td><strong>Sequential Read / Write</strong></td><td>Up to 7,450 MB/s Read / 6,900 MB/s Write</td><td>Up to 7,300 MB/s Read / 6,600 MB/s Write</td></tr><tr><td><strong>Random 4K Performance</strong></td><td>Up to 1,400K / 1,550K IOPS</td><td>Up to 1,200K / 1,100K IOPS</td></tr><tr><td><strong>DRAM Cache &amp; Controller</strong></td><td>In-House Pascal Controller + 2GB LPDDR4</td><td>In-House WD Controller + 2GB DDR4</td></tr><tr><td><strong>Rated Endurance (2TB)</strong></td><td>1,200 TBW + 5-Year Limited Warranty</td><td>1,200 TBW + 5-Year Limited Warranty</td></tr><tr><td><strong>Thermal Profile</strong></td><td>High Power Efficiency per Watt</td><td>Slightly Warmer Under Full Write Bursts</td></tr></tbody>
+      </table>
+    </div>
 
     <section><h2>1. Two Top-Tier DRAM Gen4 Drives Built for Different Peaks</h2><p>Even with PCIe 5.0 drives appearing at the top end, flagship Gen4 NVMe drives with dedicated onboard DRAM remain the sweet spot for Proxmox hosts, Synology/UGREEN NVMe caches, and creators. Both the Samsung 990 PRO 2TB and WD_BLACK SN850X 2TB deliver full 1,200 TBW endurance ratings, dedicated DRAM mapping tables, and mature firmware — yet their controllers behave noticeably differently when pushed past empty-drive benchmarks.</p></section><section><h2>2. Random IOPS, VM Virtualization &amp; Power Efficiency</h2><p>Samsung engineered the 990 PRO around a newer 8nm Pascal controller tuned specifically for throughput-per-watt and tight random read/write consistency. Inside cramped Mini PCs, thin workstations, or compact NAS NVMe sleds with limited airflow, the 990 PRO consistently produces fewer thermal throttling spikes per gigabyte written and posts class-leading 4K queue-depth latency for SQLite, Postgres, and multi-VM boot storms.</p></section><section><h2>3. Sequential Copy Bursts &amp; Large Media Transfers</h2><p>Western Digital equips the SN850X with predictive thermal optimization and an aggressive dynamic pSLC cache window that shines when ingesting large video proxies, game installs, or multi-hundred-gigabyte archive snapshots. Because the SN850X frequently hits compelling multi-pack or mirrored-pair pricing, builders setting up dual-drive ZFS mirrors often prefer buying two SN850X sticks while staying on budget.</p></section><section><h2>4. ZFS Sync Writes, Heatsinks &amp; Firmware Maintenance</h2><p>Neither consumer drive includes enterprise power-loss protection (PLP) capacitors, so homelab builders running heavy ZFS synchronous databases should ensure clean UPS backup via APC or CyberPower units. Both drives ship with optional factory heatsink variants or fit cleanly under motherboard M.2 armor; installing current firmware via Samsung Magician or WD Dashboard on Windows/boot media is always smart practice before provisioning a Linux ZFS mirror.</p></section><section><h2>5. Final Selection Guide for Builders</h2><p>Choose the Samsung 990 PRO 2TB for thermally constrained Mini PCs, hypervisor OS pools, and latency-sensitive database containers where random IOPS and efficiency win. Pick the WD_BLACK SN850X 2TB for bulk content creation, PlayStation 5 expansion, high-speed scratch disks, and value-focused dual-NVMe RAID-1 arrays.</p></section>
 
@@ -82,7 +86,7 @@
     </div>
 
     <footer class="disclosure">
-      <strong>Disclosure &amp; Pricing Notice:</strong> As an Amazon Associate I earn from qualifying purchases. Prices and availability are accurate as of the date/time indicated and are subject to change. Any price and availability information displayed on Amazon.com at the time of purchase will apply to the purchase of this product. Last audited 2026-12-09 02:15 UTC.
+      <strong>Disclosure &amp; Pricing Notice:</strong> As an Amazon Associate I earn from qualifying purchases. Prices and availability are accurate as of the date/time indicated and are subject to change. Any price and availability information displayed on Amazon.com at the time of purchase will apply to the purchase of this product. Last audited 2026-12-09 06:12 UTC.
     </footer>
   </div>
   <script>(function(){document.addEventListener('click',function(e){var a=e.target.closest('a[href*="amazon.com"]');if(!a)return;if(typeof window.clarity==='function'){window.clarity('event','amazon_outbound_click');window.clarity('set','last_amazon_url',a.href);}},{passive:true});})();</script>

@@ -11,7 +11,7 @@
   body { margin:0; font-family:Inter,system-ui,-apple-system,sans-serif; background:#090d16; color:#e2e8f0; line-height:1.65; }
   .wrap { max-width:980px; margin:0 auto; padding:1.5rem 1.25rem 3rem; }
   .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; padding-bottom:1rem; border-bottom:1px solid #1e293b; margin-bottom:1.5rem; font-size:0.9rem; }
-  .nav a { color:#38bdf8; text-decoration:none; font-weight:700; }
+  .nav a { color:#38bdf8; text-decoration:none; font-weight:700; min-height:48px; display:inline-flex; align-items:center; }
   .hero { background:#0f172a; border:1px solid #1e293b; border-radius:14px; padding:1.5rem; margin-bottom:1.5rem; }
   .pill { display:inline-block; background:rgba(16,185,129,0.14); color:#34d399; border:1px solid rgba(16,185,129,0.35); padding:0.2rem 0.65rem; border-radius:999px; font-size:0.75rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; }
   h1 { margin:0.65rem 0 0.5rem; font-size:1.75rem; line-height:1.25; color:#f8fafc; }
@@ -21,6 +21,7 @@
   .cta { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0.7rem 1.15rem; border-radius:9px; background:#f59e0b; color:#090d16; font-weight:800; text-decoration:none; margin-top:0.75rem; }
   .cta-alt { background:#38bdf8; color:#090d16; }
   table { width:100%; border-collapse:collapse; margin:1rem 0 1.5rem; background:#0f172a; border:1px solid #1e293b; border-radius:12px; overflow:hidden; font-size:0.92rem; }
+  .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
   th, td { padding:0.75rem 0.9rem; border-bottom:1px solid #1e293b; text-align:left; vertical-align:top; }
   th { background:#111c33; color:#f8fafc; font-weight:700; }
   .disclosure { margin-top:2rem; padding:1rem 1.15rem; background:#0b1220; border:1px solid #1e293b; border-radius:10px; font-size:0.84rem; color:#94a3b8; }
@@ -38,7 +39,7 @@
       </div>
     </nav>
     <header class="hero">
-      <span class="pill">Editorial Comparisons • Updated 2026-12-09 02:15 UTC</span>
+      <span class="pill">Editorial Comparisons • Updated 2026-12-09 06:12 UTC</span>
       <h1>Prosumer Head-to-Head Comparisons</h1>
       <p style="color:#cbd5e1;margin:0.35rem 0 0">Long-form technical matchups built for homelab architects, NVR installers, and prosumer builders.</p>
     </header>
