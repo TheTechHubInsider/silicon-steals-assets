@@ -88,10 +88,14 @@
   .faq-card p { margin:0.45rem 0 0; color:var(--color-ink-2); max-width:56ch; line-height:1.75; }
   .section-copy { margin:3.75rem 0; }
   .section-copy p { color:var(--color-ink-2); max-width:56ch; line-height:1.75; }
+  .quick-verdict { margin:2rem 0 0.5rem; background:var(--color-paper-2); border:1px solid var(--color-rule-2); border-top:4px solid var(--color-ink); padding:1.5rem 1.75rem; }
+  .quick-verdict h2 { margin:0 0 0.6rem; font-size:1.1rem; letter-spacing:0.05em; text-transform:uppercase; }
+  .quick-verdict .qv-line { margin:0 0 1rem; color:var(--color-ink-2); max-width:76ch; line-height:1.65; font-size:0.98rem; }
+  .quick-verdict .table-wrap { margin:0 0 0.9rem; }
+  .quick-verdict table { font-size:0.9rem; }
+  .quick-verdict .qv-more { margin:0; font-size:0.92rem; }
 </style>
   <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ys89jeejuo");</script>
-  <meta name="ga4-measurement-id" content="G-2E0QRGYNKC">
-  <script src="/js/analytics_events.js" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Samsung 990 PRO 2TB vs WD_BLACK SN850X 2TB: Best Gen4 NVMe for NAS & Lab", "url": "https://www.siliconsteals.com/compare/samsung-990-pro-vs-wd-black-sn850x-nas/", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Samsung 990 PRO 2TB (PCIe 4.0)", "url": "https://www.amazon.com/dp/B0BHJJ9Y77?tag=siliconstea0a-20&ascsubtag=compare-samsung-990-pro-a"}, {"@type": "ListItem", "position": 2, "name": "WD_BLACK SN850X 2TB (PCIe 4.0)", "url": "https://www.amazon.com/dp/B0B7CMZ3QH?tag=siliconstea0a-20&ascsubtag=compare-samsung-990-pro-b"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do these drives work reliably inside Synology or UGREEN NAS bays?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both M.2 2280 Gen4 drives install cleanly in Proxmox hosts, UGREEN DXP series NAS bays, and compatible Synology NVMe slots with proper thermal pads."}}, {"@type": "Question", "name": "Which drive runs cooler inside a compact Mini PC?", "acceptedAnswer": {"@type": "Answer", "text": "The Samsung 990 PRO's 8nm controller draws less power under moderate mixed workloads, giving it a slight thermal advantage inside tight Mini PC enclosures."}}, {"@type": "Question", "name": "Do both include onboard DRAM cache for consistent speed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Unlike DRAM-less budget drives, both the 990 PRO 2TB and WD_BLACK SN850X 2TB pack dedicated 2GB DRAM buffers for responsive metadata lookups."}}, {"@type": "Question", "name": "Is 1,200 TBW enough endurance for a home lab server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Writing 100GB every single day for a decade totals roughly 365 TBW, well under one third of either drive's 1,200 TBW endurance rating."}}]}]}</script>
 </head>
 <body>
@@ -103,13 +107,13 @@
       <h1>Samsung 990 PRO 2TB vs WD_BLACK SN850X 2TB: Best Gen4 NVMe for NAS &amp; Lab</h1>
       <div class="meta-after">
         <span class="pill pill-accent">Networking &amp; Storage</span>
-        <span>Verified 2026-12-12 13:00 UTC</span>
+        <span>Verified 2026-12-12 14:56 UTC</span>
       </div>
       <p class="lead">Sustained SLC cache behavior, thermal efficiency, Proxmox VM endurance, and PlayStation 5 / workstation speeds compared.</p>
       
       <p class="disc-inline">As an Amazon Associate I earn from qualifying purchases.</p>
     </header>
-
+<section class="quick-verdict" aria-label="Quick Verdict"><h2>Quick Verdict</h2><p class="qv-line"></p><div class="table-wrap"><table><thead><tr><th>Key Spec</th><th>Samsung 990 PRO 2TB (PCIe 4.0)</th><th>WD_BLACK SN850X 2TB (PCIe 4.0)</th></tr></thead><tbody><tr><td><strong>Interface &amp; Form Factor</strong></td><td>PCIe 4.0 x4 NVMe 2.0 (M.2 2280)</td><td>PCIe 4.0 x4 NVMe 1.4 (M.2 2280)</td></tr><tr><td><strong>Sequential Read / Write</strong></td><td>Up to 7,450 MB/s Read / 6,900 MB/s Write</td><td>Up to 7,300 MB/s Read / 6,600 MB/s Write</td></tr><tr><td><strong>Random 4K Performance</strong></td><td>Up to 1,400K / 1,550K IOPS</td><td>Up to 1,200K / 1,100K IOPS</td></tr><tr><td><strong>DRAM Cache &amp; Controller</strong></td><td>In-House Pascal Controller + 2GB LPDDR4</td><td>In-House WD Controller + 2GB DDR4</td></tr></tbody></table></div><p class="qv-more"><a href="#verdict">Read the full engineering verdict &darr;</a></p></section>
     <div class="grid2">
       <div class="card">
         <h3>Samsung 990 PRO 2TB (PCIe 4.0)</h3>
@@ -147,6 +151,7 @@
       <div class="card"><h3>WD_BLACK SN850X 2TB (PCIe 4.0)</h3><a class="cta cta-alt" href="https://www.amazon.com/dp/B0B7CMZ3QH?tag=siliconstea0a-20&amp;ascsubtag=compare-samsung-990-pro-b" target="_blank" rel="sponsored noopener">Check Price on Amazon</a></div>
     </div>
   </main>
-  <footer class="site-footer"><div class="hm-wrap"><p class="footer-statement">Independent hardware notes and evergreen buyer guides for builders.</p><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/deals/">All Deals</a></li><li><a href="/compare/">Compare</a></li><li><a href="/guides/">Buyer Guides</a></li><li><a href="/news/">Tech News</a></li><li><a href="/editorial-guidelines/">Editorial Standards</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/contact/">Contact</a></li></ul><div class="disclosure"><p style="margin:0"><strong>Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Silicon Steals participates in the Amazon Services LLC Associates Program. We curate products independently and do not accept payment for favorable recommendations.</p><p style="margin:0.5rem 0 0">Prices and availability are accurate as of the date/time indicated and are subject to change. Any price and availability information displayed on Amazon.com at the time of purchase will apply to the purchase of this product. Last audited 2026-12-12 13:00 UTC.</p></div></div></footer>
+  <footer class="site-footer"><div class="hm-wrap"><p class="footer-statement">Independent hardware notes and evergreen buyer guides for builders.</p><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/deals/">All Deals</a></li><li><a href="/compare/">Compare</a></li><li><a href="/guides/">Buyer Guides</a></li><li><a href="/news/">Tech News</a></li><li><a href="/editorial-guidelines/">Editorial Standards</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/contact/">Contact</a></li></ul><div class="disclosure"><p style="margin:0"><strong>Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Silicon Steals participates in the Amazon Services LLC Associates Program. We curate products independently and do not accept payment for favorable recommendations.</p><p style="margin:0.5rem 0 0">Prices and availability are accurate as of the date/time indicated and are subject to change. Any price and availability information displayed on Amazon.com at the time of purchase will apply to the purchase of this product. Last audited 2026-12-12 14:56 UTC.</p></div></div></footer>
+  <script>(function(){document.addEventListener('click',function(e){var a=e.target.closest('a[href*="amazon.com"]');if(!a)return;if(typeof window.clarity==='function'){window.clarity('event','amazon_outbound_click');window.clarity('set','last_amazon_url',a.href);}},{passive:true});})();</script>
 </body>
 </html>
