@@ -1,4 +1,15 @@
 {
-  "updated_utc": "2026-12-27T00:00:00Z",
-  "deals": []
+  "updated_utc": "2026-12-28T00:17:47Z",
+  "deals": [
+    {
+      "asin": "B0FNRYHWF4",
+      "title": "At least Select LEGO Sets at Amazon",
+      "category": "General",
+      "affiliate_url": "https://www.amazon.com/dp/B0FNRYHWF4?tag=siliconstea0a-20",
+      "badge": "DEEP DROP \u2022 #ad",
+      "public_note": "Clippable coupon may be available on the product page",
+      "first_seen_utc": "2026-12-28T00:17:47Z",
+      "expires_utc": "2026-12-28T06:17:47Z"
+    }
+  ]
 }
